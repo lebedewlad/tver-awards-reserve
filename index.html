@@ -4,52 +4,62 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090908">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
 <title>Премия Tver Awards 2026 завершена</title>
 <meta name="description" content="Скоро здесь появятся фотографии с премии Tver Awards 2026 и анонсы новых мероприятий. Контакты организаторов для сотрудничества.">
 <link rel="canonical" href="https://tver-awards.ru/">
 <style>
-@font-face{font-family:Manrope;src:url(/fonts/manrope-500.ttf);font-display:swap}
+@font-face{font-family:Manrope;font-weight:400;src:url(/fonts/manrope-400.ttf);font-display:swap}
+@font-face{font-family:Manrope;font-weight:600;src:url(/fonts/manrope-600.ttf);font-display:swap}
+@font-face{font-family:Manrope;font-weight:800;src:url(/fonts/manrope-800.ttf);font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;overflow-x:clip;color:#faf6ec;background:#090908;font:16px/1.5 Manrope,Arial,sans-serif}
-main{width:min(88%,1720px);margin:auto;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
-header,footer{display:flex;align-items:center;justify-content:space-between;padding:clamp(20px,3.8vh,46px) 0}
-header{border-bottom:1px solid #ffffff25;text-transform:uppercase;letter-spacing:.18em;font-size:12px}
-header span{display:flex;align-items:center;gap:14px}
-svg{width:32px;fill:#e9c485}
-time{font-variant-numeric:tabular-nums;color:#edce95}
-section{position:relative;display:grid;align-content:center;padding:6vh 0;isolation:isolate}
-figure{margin:0;position:absolute;right:-5vw;top:50%;transform:translateY(-50%);width:min(53vw,81vh);z-index:-1;background:radial-gradient(closest-side,#c887292b,transparent)}
-img{width:100%;height:auto;display:block;animation:turn 18s ease-in-out infinite alternate}
-@keyframes turn{from{transform:rotate(0)}to{transform:rotate(28deg)}}
-h1{font-size:min(11.3vw,19vh,240px);line-height:.88;letter-spacing:-.075em;font-weight:400;margin:0 0 .28em -.045em}
-em{display:block;color:#f1d395;font:italic 1.07em/.98 Georgia,'Times New Roman',serif;letter-spacing:-.065em;margin-left:.29em}
-p{margin:0;color:#c4c0b9;max-width:24em;font-size:clamp(16px,1.35vw,23px);text-wrap:pretty}
-strong{display:block;color:#fff9ee;font-size:1.28em;letter-spacing:-.04em;font-weight:400;margin-bottom:.35em}
-footer{border-top:1px solid #ffffff30;color:#c4c0b9}
-footer span{max-width:25em;text-wrap:balance}
-a{display:flex;align-items:center;gap:20px;text-decoration:none;color:#faf6ec;font-size:clamp(22px,2.1vw,38px);letter-spacing:-.035em}
-a svg{border-radius:50%;width:1.8em;padding:.48em;background:#efd198;fill:#100f0e;transition:transform .35s}
-a:hover svg,a:focus-visible svg{transform:rotate(-30deg)}
-@media(max-aspect-ratio: 1/1), (max-width:760px){
-main{width:88%}header{font-size:10px;letter-spacing:.13em}header span{gap:9px}header svg{width:24px}
-section{text-align:center;justify-items:center;padding:0 0 3svh}
-figure{position:relative;top:auto;right:auto;transform:none;width:min(81vw,39svh);margin:-1vh 0 -2vh}
-h1{font-size:min(20vw,11vh);margin:0 0 .28em -.45em}
-em{margin-left:.43em}
-p{font-size:clamp(15px,3.8vw,20px);text-wrap:balance}
-footer{flex-direction:column;gap:10px;font-size:14px;text-align:center;padding:2.5svh 0 3svh}a{gap:14px;font-size:23px}
+body{margin:0;background:#090908;color:#f8f6f1;font:16px/1.5 Manrope,sans-serif;--gold:#e5c688;display:grid;grid-template-rows:auto 1fr auto;min-height:100vh;min-height:100svh}
+header,footer{margin:0 6vw;display:flex;align-items:center;justify-content:space-between;padding:clamp(18px,3.2vh,40px) 0}
+header{font-weight:800;letter-spacing:.13em;line-height:1.2}
+.brand{display:flex;gap:12px;align-items:center}
+.brand b{position:relative;font-size:34px;line-height:1;color:var(--gold);padding-right:7px}
+.brand b:after{content:"✦";position:absolute;right:0;bottom:0;font-size:14px}
+small{display:block;font-size:9px;font-weight:600;letter-spacing:.2em;color:#d0cbc0;margin-top:5px}
+button{color:#eadcbc;background:transparent;border:1px solid #e5c68855;border-radius:50%;width:44px;height:44px;cursor:pointer;display:grid;place-items:center}
+button:before{content:'';width:5px;height:12px;border-inline:2px solid currentColor}
+.motion-paused button:before{height:0;width:0;border:7px solid transparent;border-left:10px solid;margin-right:-10px}
+button[hidden]{display:none}
+main{position:relative;display:grid;text-align:center;place-content:center;justify-items:center;isolation:isolate;min-height:400px;padding:32px 0}
+.art{width:min(97vw,87svh,980px);aspect-ratio:1;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;mask-image:radial-gradient(closest-side,#0005 35%,#000 73%);-webkit-mask-image:radial-gradient(closest-side,#0005 35%,#000 73%)}
+.art:after{content:"";position:absolute;inset:30% 0;background:linear-gradient(transparent,#09090877 34%,#09090877 70%,transparent)}
+canvas,img{position:absolute;width:100%;height:100%;inset:0}
+.webgl-ready img{display:none}
+h1{font-size:clamp(46px,min(6.1vw,8.5svh),104px);font-weight:600;letter-spacing:-.065em;line-height:1.06;margin:24px 0;text-shadow:0 2px 32px #000}
+h1 span{display:block;color:var(--gold)}
+.label{font-size:11px;letter-spacing:.18em;color:#f3e7d2;text-transform:uppercase}
+p{margin:0;font-size:clamp(16px,1.3vw,21px);line-height:1.55;letter-spacing:-.015em;color:#e3ded5;text-shadow:0 1px 9px #000}
+footer{border-top:1px solid #ffffff24;color:#c5c0b7;position:relative}
+footer span{max-width:24em;text-wrap:balance}
+a{background:var(--gold);color:#16130d;text-decoration:none;padding:15px 25px;border-radius:40px;font-weight:600;display:flex;align-items:center;gap:18px}
+a:hover{background:#f5da9f}svg{width:18px;fill:currentColor}
+@media(max-width:760px){
+header{font-size:14px}small{font-size:8px}
+.art{width:min(100vw,60svh)}
+h1{font-size:min(10vw,62px);margin:0;display:grid;align-content:center;height:min(90vw,54svh)}
+main{padding:0;grid-template-rows:40px auto 40px}
+.label{align-self:center}
+p{align-self:center}
+.label{font-size:9px;letter-spacing:.15em}
+p{font-size:clamp(13px,3.7vw,17px)}
+footer{flex-direction:column;text-align:center;gap:15px;font-size:14px;padding:20px 0 28px}
+a{font-size:16px;padding:14px 24px}
+main{min-height:320px}
 }
-@media(prefers-reduced-motion:reduce){img{animation:none}}
-@media(max-height:700px) and (max-width:480px){header,footer{padding:10px 0}figure{width:30svh}h1{font-size:10svh}footer span{font-size:13px}}
 </style></head>
-<body><main>
-<header><span><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M20 0Q23 17 40 20Q23 23 20 40Q17 23 0 20Q17 17 20 0"/></svg>Премия года в Твери</span><time datetime="2026">2026</time></header>
-<section>
-<figure><img src="/award-star.svg" alt="" width="1200" height="1200"></figure>
-<h1 aria-label="Tver Awards 2026">Tver <em>Awards</em></h1>
-<p><strong>Премия 2026 года завершена.</strong>Скоро здесь появятся фотографии с&nbsp;премии и&nbsp;анонсы новых мероприятий.</p>
-</section>
+<body>
+<header><div class="brand"><b aria-hidden="true">T</b><div>TVER<small>AWARDS · 2026</small></div></div><button hidden aria-label="Приостановить анимацию"></button></header>
+<main class="story-intro">
+<div class="art" aria-hidden="true"><img src="/gold-2026.jpg" alt=""><canvas id="gold-scene"></canvas></div>
+<div class="label">Премия 2026 года завершена</div>
+<h1>Tver Awards.<span>Спасибо, Тверь!</span></h1>
+<p>Скоро здесь появятся фотографии<br>с&nbsp;премии и&nbsp;анонсы новых мероприятий.</p>
+</main>
 <footer><span>По вопросам будущего партнёрства и&nbsp;сотрудничества свяжитесь с&nbsp;нами</span>
 <a href="tel:+79038096808">+7 (903) 809-68-08<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H3Q2 3 2 5C3 14 10 21 19 22Q21 22 21 20V16L16 14L13 16Q9 14 8 11L10 8L8 3Z"/></svg></a></footer>
-</main></body></html>
+<script defer src="/finale.js"></script>
+</body></html>
